@@ -11,7 +11,7 @@ Fork Binder using the "Fork" Button in the top right of the Github screen, and c
 
 ## Run the Website Locally
 After cloning the repository, start the website locally by simply running
-> python3 ssi_server.py
+> `python3 ssi_server.py`
 
 in the terminal from the directory the website was cloned into.
 Note that if you get a "Permission Denied" error, you may need to run `chmod +x ssi_server.py` and try again.
